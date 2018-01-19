@@ -1,1 +1,2 @@
-Welcome to the qingzhenyun-api-doc wiki!
+清真云中文文档。
+点击右边目录以继续。
